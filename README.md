@@ -51,15 +51,9 @@ I'm a founder and backend-focused engineer who takes web products from an empty 
 
 ---
 
-
-
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=dakerdenis&show_icons=true&theme=tokyonight&include_all_commits=true&cache_seconds=1800"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakerdenis&layout=compact&theme=tokyonight&langs_count=8&cache_seconds=1800"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dakerdenis&theme=tokyonight" alt="GitHub Streak"/>
+  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dakerdenis&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
+  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dakerdenis&layout=compact&theme=tokyonight&langs_count=8&hide_border=true"/>
 </p>
 
 ---
