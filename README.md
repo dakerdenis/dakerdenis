@@ -24,7 +24,7 @@ I'm a founder and backend-focused engineer who takes web products from an empty 
 
 - 🏗 I build products **from scratch** — no templates, real architecture, technical SEO baked into the foundation
 - 🐍 Working daily with **Python / Django**, decomposing monoliths and shipping autonomously
-- 🌍 Based in Baku 🇦🇿 — comfortable across **English, Russian, Azerbaijani** (and learning Mandarin)
+- 🌍 Based in Baku 🇦🇿 — comfortable across **English, Russian, German, Azerbaijani** 
 - 🤝 I care about the whole cycle: business goals → clean backend → tested release → full client ownership
 - 📫 Reach me at **dakerdenis@gmail.com**
 
