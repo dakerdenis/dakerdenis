@@ -5,8 +5,8 @@
   <a href="https://www.linkedin.com/in/denis-akershteyn">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://daker.az">
-    <img src="https://img.shields.io/badge/Website-daker.az-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+  <a href="https://daker.site">
+    <img src="https://img.shields.io/badge/Website-daker.site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
   </a>
   <a href="https://www.instagram.com/daker.website">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
