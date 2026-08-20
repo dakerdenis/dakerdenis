@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Denis Akershteyn</h1>
+<h1 align="center">I'm Denis Akershteyn</h1>
 <h3 align="center">Founder @ DAKER · Project Manager & Lead Backend Developer · Building full-cycle web products</h3>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
 I'm a founder and backend-focused engineer who takes web products from an empty repo to a live, client-owned platform — architecture, backend, QA, deployment, and handover included. I run **DAKER**, a web development studio ([daker.az](https://daker.az) · [daker.site](https://daker.site)), and lead backend + project management on an AI-powered medical knowledge platform.
 
@@ -51,20 +51,20 @@ I'm a founder and backend-focused engineer who takes web products from an empty 
 
 ---
 
-### 📊 GitHub Stats
+
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=dakerdenis&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakerdenis&layout=compact&theme=tokyonight&langs_count=8"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=dakerdenis&show_icons=true&theme=tokyonight&include_all_commits=true&cache_seconds=1800"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakerdenis&layout=compact&theme=tokyonight&langs_count=8&cache_seconds=1800"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dakerdenis&theme=tokyonight" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=dakerdenis&theme=tokyonight" alt="GitHub Streak"/>
 </p>
 
 ---
 
-### 🚀 What I'm Building
+
 
 - **DAKER Studio** — custom web platforms with direct client contact, QA before launch, and full infrastructure handover
 - **MedInternet** — AI-powered medical knowledge platform (backend lead + project management)
