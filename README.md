@@ -20,7 +20,7 @@ Open to remote backend roles.
 
 ## At MedInternet (private code)
 
-- Took the platform from zero to a production-ready MVP in 4 months as the only backend engineer
+- Took the platform from zero to a production-ready MVP in 4 months and now lead the team developing it
 - Designed a multi-database structure for 80,000+ medical entities
 - Built a multi-agent system on the Claude API with human approval, audit logs and rollback
 - Automated translation and validation of 150,000+ entries in 5 languages
