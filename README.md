@@ -2,7 +2,7 @@
 
 **Lead Backend Developer · Python / Django · PHP / Laravel · LLM integration**
 
-I build backend systems from the first line of code to a running server: architecture, database, API, deployment and support. I currently lead backend development at MedInternet, an AI-powered medical knowledge platform, and run [DAKER](https://daker.site), a small web studio.
+I build backend systems from the first line of code to a running server: architecture, database, API, deployment and support. I currently lead all development at MedInternet, an AI-powered medical knowledge platform, and run [DAKER](https://daker.site), a small web studio.
 
 Open to remote backend roles.
 
@@ -20,7 +20,8 @@ Open to remote backend roles.
 
 ## At MedInternet (private code)
 
-- Took the platform from zero to a production-ready MVP in 4 months and now lead the team developing it
+- Lead all development on the project: architecture, technical decisions and the team's work
+- Took the platform from zero to a production-ready MVP in 4 months
 - Designed a multi-database structure for 80,000+ medical entities
 - Built a multi-agent system on the Claude API with human approval, audit logs and rollback
 - Automated translation and validation of 150,000+ entries in 5 languages
