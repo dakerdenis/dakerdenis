@@ -1,69 +1,38 @@
-<h1 align="center">I'm Denis Akershteyn</h1>
-<h3 align="center">Founder @ DAKER · Project Manager & Lead Backend Developer · Building full-cycle web products</h3>
+# Denis Akershteyn
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/denis-akershteyn">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://daker.site">
-    <img src="https://img.shields.io/badge/Website-daker.site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
-  </a>
-  <a href="https://www.instagram.com/daker.website">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:dakerdenis@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+**Lead Backend Developer · Python / Django · PHP / Laravel · LLM integration**
 
----
+I build backend systems from the first line of code to a running server: architecture, database, API, deployment and support. I currently lead backend development at MedInternet, an AI-powered medical knowledge platform, and run [DAKER](https://daker.site), a small web studio.
 
-###  About Me
+Open to remote backend roles.
 
-I'm a founder and backend-focused engineer who takes web products from an empty repo to a live, client-owned platform — architecture, backend, QA, deployment, and handover included. I run **DAKER**, a web development studio ([daker.az](https://daker.az) · [daker.site](https://daker.site)), and lead backend + project management on an AI-powered medical knowledge platform.
+[LinkedIn](https://www.linkedin.com/in/denis-akershteyn) · [daker.site](https://daker.site) · [dakerdenis@gmail.com](mailto:dakerdenis@gmail.com)
 
-- 🏗 I build products **from scratch** — no templates, real architecture, technical SEO baked into the foundation
-- 🐍 Working daily with **Python / Django**, decomposing monoliths and shipping autonomously
-- 🌍 Based in Baku 🇦🇿 — comfortable across **English, Russian, German, Azerbaijani** 
-- 🤝 I care about the whole cycle: business goals → clean backend → tested release → full client ownership
-- 📫 Reach me at **dakerdenis@gmail.com**
+## Selected projects
 
----
+| Project | What it is | Stack |
+|---|---|---|
+| [KONSiS Group](https://github.com/dakerdenis/konsis-portal) · closed portal | B2B service catalog where each client sees only their own services and prices | Django REST, React, TypeScript, PostgreSQL, Docker |
+| [CHINT Caucasus](https://github.com/dakerdenis/chint) · [live](https://chintcaucasus.com) | Corporate platform in 4 languages with a product catalog synced from a partner API | Django, Docker, Nginx |
+| [Capsule PPF](https://github.com/dakerdenis/capsule-ppf) · [live](https://capsuleppf.com) | Product verification and time-limited warranties with SMS and PDF certificates | Laravel, MySQL, Docker |
+| [OUSVOW Jewelry](https://github.com/dakerdenis/jewelry_catalog) · [live](https://ousvowjewelry.com) | Jewelry catalog with faceted filtering and automatic image optimization | Django, Pillow, Docker |
+| [Altaysel](https://github.com/dakerdenis/altaysel-architect) · [live](https://altaysel.az) | Architecture bureau site with an interactive project map and admin panel | Laravel, MySQL |
 
-### 🛠 Tech Stack
+## At MedInternet (private code)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+- Took the platform from zero to a production-ready MVP in 4 months as the only backend engineer
+- Designed a multi-database structure for 80,000+ medical entities
+- Built a multi-agent system on the Claude API with human approval, audit logs and rollback
+- Automated translation and validation of 150,000+ entries in 5 languages
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Tech
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+- **Backend:** Python, Django, PHP, Laravel, REST API, Celery
+- **Data:** PostgreSQL, MySQL, Redis, SQLite
+- **AI:** Claude API, OpenAI API, RAG, tool use, multi-agent systems
+- **Infrastructure:** Docker, Nginx, Linux, GitHub Actions
+- **Frontend:** JavaScript, React, HTML, CSS
 
----
+## Languages
 
-<p align="center">
-  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dakerdenis&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
-  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dakerdenis&layout=compact&theme=tokyonight&langs_count=8&hide_border=true"/>
-</p>
-
----
-
-
-
-- **DAKER Studio** — custom web platforms with direct client contact, QA before launch, and full infrastructure handover
-- **MedInternet** — AI-powered medical knowledge platform (backend lead + project management)
-- Currently deepening **Python, Docker, and system architecture**
-
----
-
-<p align="center"><i>Turning business problems into shipped, client-owned products.</i></p>
+Russian (native) · English (C1) · German (B2) · Azerbaijani (B2)
