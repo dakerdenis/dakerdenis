@@ -8,6 +8,16 @@ Open to remote backend roles.
 
 [LinkedIn](https://www.linkedin.com/in/denis-akershteyn) · [daker.site](https://daker.site) · [dakerdenis@gmail.com](mailto:dakerdenis@gmail.com)
 
+## Current work: MedInternet
+
+AI-powered medical knowledge platform for doctors: patient visits, ranked diagnosis suggestions, drug interaction checks. [Live](https://medinternet.app) · private code
+
+- Lead all development on the project: architecture, technical decisions and the team's work
+- Took the platform from zero to a production-ready MVP in 4 months
+- Designed a multi-database structure for 80,000+ medical entities
+- Built a multi-agent system on the Claude API with human approval, audit logs and rollback
+- Automated translation and validation of 150,000+ entries in 5 languages
+
 ## Selected projects
 
 | Project | What it is | Stack |
@@ -17,14 +27,6 @@ Open to remote backend roles.
 | [Capsule PPF](https://github.com/dakerdenis/capsule-ppf) · [live](https://capsuleppf.com) | Product verification and time-limited warranties with SMS and PDF certificates | Laravel, MySQL, Docker |
 | [OUSVOW Jewelry](https://github.com/dakerdenis/jewelry_catalog) · [live](https://ousvowjewelry.com) | Jewelry catalog with faceted filtering and automatic image optimization | Django, Pillow, Docker |
 | [Altaysel](https://github.com/dakerdenis/altaysel-architect) · [live](https://altaysel.az) | Architecture bureau site with an interactive project map and admin panel | Laravel, MySQL |
-
-## At MedInternet (private code)
-
-- Lead all development on the project: architecture, technical decisions and the team's work
-- Took the platform from zero to a production-ready MVP in 4 months
-- Designed a multi-database structure for 80,000+ medical entities
-- Built a multi-agent system on the Claude API with human approval, audit logs and rollback
-- Automated translation and validation of 150,000+ entries in 5 languages
 
 ## Tech
 
