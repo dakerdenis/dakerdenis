@@ -1,6 +1,6 @@
 # Denis Akershteyn
 
-**Lead Backend Developer · Python / Django · PHP / Laravel · LLM integration**
+**Lead Backend Developer · AI Integration: LLM Agents, RAG, Claude API · Python / Django**
 
 I build backend systems from the first line of code to a running server: architecture, database, API, deployment and support. I currently lead all development at MedInternet, an AI-powered medical knowledge platform, and run [DAKER](https://daker.site), a small web studio.
 
